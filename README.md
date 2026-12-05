@@ -1,272 +1,221 @@
-# 👋 Hi, I'm Tushar Patel
+<!-- ═══════════════ HERO ═══════════════ -->
+<div align="center">
 
-\<h3 align="center">Aspiring Software Engineer | Full-Stack Developer | Java & Spring Boot Enthusiast\</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C7B7,50:7AA2F7,100:bb9af7&height=240&section=header&text=Hi%2C%20I'm%20Tushar%20Patel%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20Full-Stack%20%C2%B7%20AI%20Enthusiast&descSize=19&descAlignY=60&animation=fadeIn" width="100%" alt="Tushar Patel banner" />
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00C7B7&center=true&vCenter=true&width=750&lines=Building+Scalable+Full-Stack+Applications;Exploring+AI+%26+Retrieval-Augmented+Generation;Java+%7C+Spring+Boot+%7C+Spring+AI+%7C+React;SIH+2025+Grand+Finalist+%7C+AI+Hackathon+Winner;300%2B+DSA+Problems+Solved](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&pause=1000\&color=00C7B7\&center=true\&vCenter=true\&width=750\&lines=Building+Scalable+Full-Stack+Applications;Exploring+AI+%26+Retrieval-Augmented+Generation;Java+%7C+Spring+Boot+%7C+Spring+AI+%7C+React;SIH+2025+Grand+Finalist+%7C+AI+Hackathon+Winner;300%2B+DSA+Problems+Solved)" alt="Typing SVG" />
-\</p>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00C7B7&center=true&vCenter=true&width=780&height=50&lines=Building+Full-Stack+Applications;Java+%7C+Spring+Boot+%7C+Spring+AI;React+%7C+Next.js+%7C+Python;Exploring+Generative+AI+%26+RAG;SIH+2025+Grand+Finalist+%F0%9F%8F%85+%7C+AI+Hackathon+Winner+%F0%9F%A5%87" alt="Typing SVG" />
 
-\<p align="center">
-&#x20; \<a href="[https://devpilot-bice.vercel.app/](https://devpilot-bice.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/🚀\_Explore_DevPilot-Live_Demo-00C7B7?style=for-the-badge](https://img.shields.io/badge/🚀_Explore_DevPilot-Live_Demo-00C7B7?style=for-the-badge)" />
-&#x20; \</a>
-\</p>
+<br/>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=tusharpatel0701&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=tusharpatel0701\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-&#x20; \<a href="[https://www.linkedin.com/in/tushar-patel-778464275/](https://www.linkedin.com/in/tushar-patel-778464275/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:tusharpat0701\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Reach%20Out-D14836?style=flat&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Reach%20Out-D14836?style=flat\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://leetcode.com/u/TusharPatel0701](https://leetcode.com/u/TusharPatel0701)">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-1665%20Rating-FFA116?style=flat&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-1665%20Rating-FFA116?style=flat\&logo=leetcode\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://codechef.com/users/tusharpat0701](https://codechef.com/users/tusharpat0701)">
-&#x20;   \<img src="[https://img.shields.io/badge/CodeChef-2★%201432-5B4638?style=flat&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-2★%201432-5B4638?style=flat\&logo=codechef\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<a href="https://devpilot-bice.vercel.app/"><img src="https://img.shields.io/badge/🚀_Try_DevPilot-Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="DevPilot Live Demo" /></a>
+<a href="https://www.linkedin.com/in/tushar-patel-778464275/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:tusharpat0701@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
----
+<br/>
 
-## 💫 About Me
+<a href="https://leetcode.com/u/TusharPatel0701"><img src="https://img.shields.io/badge/LeetCode-1665-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+<a href="https://codechef.com/users/tusharpat0701"><img src="https://img.shields.io/badge/CodeChef-2%E2%98%85_1432-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+<img src="https://komarev.com/ghpvc/?username=tusharpatel0701&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+<img src="https://img.shields.io/badge/Status-Open%20to%20Internships%20%26%20SDE%20Roles-brightgreen?style=flat-square" alt="Open to work" />
 
-I'm a Computer Science student and aspiring Software Engineer passionate about building practical software products, solving engineering problems, and exploring AI-powered applications.
+</div>
 
-- 🎓 Pursuing **B.Tech in CSE (Data Science)** at Galgotias College of Engineering & Technology.
-- 🎓 Also pursuing **BSc in Data Science & Applications from IIT Madras**.
-- 💻 Building full-stack applications using **Java, Spring Boot, React, Python, and REST APIs**.
-- 🤖 Exploring **Generative AI, Spring AI, RAG, Vector Databases, and Semantic Search**.
-- 🧠 Strong foundation in **Data Structures & Algorithms, OOP, DBMS, and Problem Solving**.
-- 🏆 **Winner — First AI Global Summit Hackathon 2026**, GLA University.
-- 🏅 **Grand Finalist — Smart India Hackathon 2025**.
-- 🌐 Student Volunteer at **ICDPN-2025**, coordinating research sessions with international delegates.
-- 🎯 Interested in building scalable backend systems and intelligent developer tools.
-- 🚀 Open to **Software Development Internships and SDE opportunities**.
+<br/>
 
----
+<!-- ═══════════════ ABOUT ═══════════════ -->
+## 👨‍💻 About Me
 
-## 🏆 Achievements & Recognition
+I'm a Computer Science student who enjoys backend engineering and building practical, AI-powered applications.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/SIH%202025-Grand%20Finalist-orange?style=for-the-badge](https://img.shields.io/badge/SIH%202025-Grand%20Finalist-orange?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/AI%20Global%20Summit%202026-Winner-success?style=for-the-badge](https://img.shields.io/badge/AI%20Global%20Summit%202026-Winner-success?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/LeetCode-300%2B%20Problems%20Solved-yellow?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-300%2B%20Problems%20Solved-yellow?style=for-the-badge\&logo=leetcode)" />
-\</p>
+<table>
+<tr>
+<td width="55%" valign="top">
 
-- 🥇 Winner at the First AI Global Summit Hackathon 2026 — GLA University.
-- 🏅 Grand Finalist at Smart India Hackathon 2025.
-- 💡 Built technology solutions addressing real-world problems through hackathons.
-- 🧩 Solved 300+ Data Structures and Algorithms problems on LeetCode.
+**🎓 Education**
+- B.Tech **CSE (Data Science)** — Galgotias College of Engineering & Technology
+- **BSc Data Science & Applications** — IIT Madras
 
----
+**💻 What I build with**
+- Java, Spring Boot, React, Python, REST APIs
 
+**🤖 What I'm exploring**
+- Generative AI, Spring AI, RAG, Vector Databases
+
+**🌐 Beyond code**
+- Student Volunteer at **ICDPN-2025**, coordinating research sessions with international delegates
+
+</td>
+<td width="45%" valign="top">
+
+**🏆 Highlights**
+- 🥇 Winner — **First AI Global Summit Hackathon 2026** (GLA University)
+- 🏅 Grand Finalist — **Smart India Hackathon 2025**
+- 🧩 **300+** problems solved on LeetCode
+- 🎯 Interested in scalable backends & AI developer tools
+- 🚀 Open to **internships & SDE roles**
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/🥇_AI_Global_Summit_2026-Winner-success?style=for-the-badge" alt="AI Global Summit Winner" />
+<img src="https://img.shields.io/badge/🏅_Smart_India_Hackathon_2025-Grand_Finalist-orange?style=for-the-badge" alt="SIH Grand Finalist" />
+<img src="https://img.shields.io/badge/🧩_LeetCode-300%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
+
+</div>
+
+<br/>
+
+<!-- ═══════════════ PROJECTS ═══════════════ -->
 ## 🚀 Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<div align="center">
 
-### 🤖 [DevPilot — AI Codebase Assistant](https://github.com/tusharpatel0701/devpilot)
+<a href="https://github.com/tusharpatel0701/devpilot"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=tusharpatel0701&repo=devpilot&theme=tokyonight&hide_border=true" alt="DevPilot repo card" /></a>
+<a href="https://github.com/tusharpatel0701/GetPlaced-Placement-Portal"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=tusharpatel0701&repo=GetPlaced-Placement-Portal&theme=tokyonight&hide_border=true" alt="GetPlaced repo card" /></a>
 
-\<a href="[https://devpilot-bice.vercel.app/](https://devpilot-bice.vercel.app/)">
-&#x20; \<img src="[https://img.shields.io/badge/Live%20Demo-Explore%20DevPilot-00C7B7?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live%20Demo-Explore%20DevPilot-00C7B7?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-\</a>
+</div>
 
-An AI-powered developer assistant that connects GitHub repositories, indexes source code, and answers natural-language questions using Retrieval-Augmented Generation.
+### 🤖 [DevPilot — AI-Powered Codebase Assistant](https://github.com/tusharpatel0701/devpilot)
 
-**Key Highlights**
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20DevPilot-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://devpilot-bice.vercel.app/)
+[![Source](https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tusharpatel0701/devpilot)
 
-- GitHub OAuth 2.0 integration.
-- Asynchronous repository indexing.
-- Code chunking and Gemini embeddings.
-- Semantic search using PostgreSQL + PGVector.
-- Context-aware AI responses with file-level citations.
-- Deployed using Vercel, Render, and Supabase.
+Connect a GitHub repository, index its source code, and ask questions about it in plain English — answered with **Retrieval-Augmented Generation** and file-level citations.
 
-**Tech Stack**
+```mermaid
+flowchart LR
+    A[GitHub OAuth 2.0] --> B[Repo Sync]
+    B --> C[Async Indexing]
+    C --> D[Code Chunking]
+    D --> E[Gemini Embeddings]
+    E --> F[(PostgreSQL + PGVector)]
+    G[Your Question] --> H[Semantic Search]
+    F --> H
+    H --> I[Gemini + Context]
+    I --> J[Answer with File Citations]
+```
 
-`Java` `Spring Boot` `Spring AI` `Next.js` `React` `PostgreSQL` `PGVector` `Gemini` `Docker`
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring AI](https://img.shields.io/badge/Spring%20AI-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![PGVector](https://img.shields.io/badge/PGVector-336791?style=flat-square)
+![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-\</td>
-\<td width="50%" valign="top">
+<br/>
 
-### 🎓 [GetPlaced — Placement Portal](https://github.com/tusharpatel0701/GetPlaced-Placement-Portal)
+### 🎓 [GetPlaced — Placement Management Portal](https://github.com/tusharpatel0701/GetPlaced-Placement-Portal)
 
-\<a href="[https://getplaced-placement-portal.onrender.com/](https://getplaced-placement-portal.onrender.com/)">
-&#x20; \<img src="[https://img.shields.io/badge/Live%20Demo-View%20Project-success?style=for-the-badge&logo=render&logoColor=white](https://img.shields.io/badge/Live%20Demo-View%20Project-success?style=for-the-badge\&logo=render\&logoColor=white)" />
-\</a>
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-View%20Project-success?style=for-the-badge&logo=render&logoColor=white)](https://getplaced-placement-portal.onrender.com/)
 
-A role-based placement management system that streamlines recruitment workflows for administrators, companies, and students.
+A role-based platform that streamlines recruitment workflows for **students, companies and administrators**.
 
-**Key Highlights**
+| ⚡ Performance | 🔐 Access | ⚙️ Background Jobs |
+|:---:|:---:|:---:|
+| API latency **420ms → 180ms** with Redis caching | Role-based authentication & access control | Celery workers for async tasks |
 
-- Role-based access and authentication.
-- Placement and recruitment workflows.
-- Redis caching for improved API performance.
-- Background task processing with Celery.
-- Reduced average API latency from **420ms to 180ms**.
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat-square&logo=bootstrap&logoColor=white)
 
-**Tech Stack**
-
-`Python` `Flask` `Vue.js` `MySQL` `Redis` `Celery` `Bootstrap`
-
-\</td>
-\</tr>
-
-\<tr>
-\<td colspan="2" valign="top">
+<br/>
 
 ### 🛕 [DevDhamPath — Smart Temple & Pilgrimage Management](https://github.com/The-New-Kid/Codecatalysts)
 
-\<img src="[https://img.shields.io/badge/SIH%202025-Grand%20Finalist-orange?style=flat](https://img.shields.io/badge/SIH%202025-Grand%20Finalist-orange?style=flat)" />
+![SIH 2025](https://img.shields.io/badge/Smart%20India%20Hackathon%202025-Grand%20Finalist-orange?style=flat-square)
 
-Developed as part of **Smart India Hackathon 2025**, DevDhamPath focuses on improving pilgrimage management and visitor safety.
+A smart pilgrimage management solution built for visitor safety and smoother crowd handling.
 
-**Key Highlights**
+| 📱 Entry | 🗓️ Booking | 🆘 Safety | 🚗 Crowd |
+|:---:|:---:|:---:|:---:|
+| QR-based entry & exit | Real-time slot booking | SOS alerts & live location | Crowd & parking management |
 
-- QR-based entry and exit validation.
-- Real-time slot booking.
-- SOS alerts and live location tracking.
-- Crowd and parking management.
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
+![REST](https://img.shields.io/badge/REST%20APIs-005571?style=flat-square)
 
-**Tech Stack**
+<br/>
 
-`Vue.js` `Flask` `SQLite` `REST APIs` `Capacitor`
+<!-- ═══════════════ TECH STACK ═══════════════ -->
+## 🛠️ Tech Stack
 
-\</td>
-\</tr>
-\</table>
+<div align="center">
 
----
+<img src="https://skillicons.dev/icons?i=java,spring,python,flask,js,react,nextjs,vue,html,css,bootstrap&theme=dark" alt="Languages and frameworks" />
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite,docker,git,github,vercel&theme=dark" alt="Databases and tools" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Spring%20AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring AI" />
+<img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge" alt="RAG" />
+<img src="https://img.shields.io/badge/PGVector-336791?style=for-the-badge" alt="PGVector" />
+<img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+<img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge" alt="REST APIs" />
 
-## 💻 Tech Stack & Tools
+</div>
 
-### Languages
+<br/>
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54](https://img.shields.io/badge/Python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=323330](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=323330)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />
-\</p>
-
-### Backend & AI
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Spring%20AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white](https://img.shields.io/badge/Spring%20AI-6DB33F?style=for-the-badge\&logo=spring\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge](https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge](https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)" />
-\</p>
-
-### Frontend
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />
-&#x20; \<img src="[https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge\&logo=vuedotjs\&logoColor=4FC08D)" />
-&#x20; \<img src="[https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge\&logo=bootstrap\&logoColor=white)" />
-\</p>
-
-### Databases, Cloud & Tools
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge\&logo=mysql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge\&logo=redis\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/PGVector-336791?style=for-the-badge](https://img.shields.io/badge/PGVector-336791?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05033?style=for-the-badge\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)" />
-\</p>
-
----
-
+<!-- ═══════════════ STATS ═══════════════ -->
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=tusharpatel0701&show_icons=true&theme=radical&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=tusharpatel0701\&show_icons=true\&theme=radical\&include_all_commits=true\&count_private=true)" alt="GitHub Stats" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tusharpatel0701&theme=radical&layout=compact](https://github-readme-stats.vercel.app/api/top-langs/?username=tusharpatel0701\&theme=radical\&layout=compact)" alt="Top Languages" />
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=tusharpatel0701&theme=radical](https://github-readme-streak-stats.herokuapp.com/?user=tusharpatel0701\&theme=radical)" alt="GitHub Streak" />
-\</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=tusharpatel0701&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharpatel0701&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
----
+<img src="https://streak-stats.demolab.com/?user=tusharpatel0701&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-## 🏅 GitHub Trophies
+<img src="https://github-profile-trophy.vercel.app/?username=tusharpatel0701&theme=algolia&no-frame=true&row=1&column=6&margin-w=10" alt="GitHub Trophies" />
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/tusharpatel0701?tab=repositories](https://github.com/tusharpatel0701?tab=repositories)">
-&#x20;   \<img src="[https://github-profile-trophy.vercel.app/?username=tusharpatel0701&theme=algolia&no-frame=true&row=1&column=7&margin-w=8&margin-h=8](https://github-profile-trophy.vercel.app/?username=tusharpatel0701\&theme=algolia\&no-frame=true\&row=1\&column=7\&margin-w=8\&margin-h=8)" alt="GitHub Trophies" />
-&#x20; \</a>
-\</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tusharpatel0701&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph" />
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tusharpatel0701/tusharpatel0701/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tusharpatel0701/tusharpatel0701/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/tusharpatel0701/tusharpatel0701/output/github-contribution-grid-snake.svg" />
+</picture>
 
-## 📈 Contribution Activity
+</div>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=tusharpatel0701&theme=react-dark&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=tusharpatel0701\&theme=react-dark\&hide_border=true)" alt="Contribution Activity" />
-\</p>
+<br/>
 
-\<p align="center">
-&#x20; \<picture>
-&#x20;   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/tusharpatel0701/tusharpatel0701/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/tusharpatel0701/tusharpatel0701/output/github-contribution-grid-snake-dark.svg)" />
-&#x20;   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/tusharpatel0701/tusharpatel0701/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/tusharpatel0701/tusharpatel0701/output/github-contribution-grid-snake.svg)" />
-&#x20;   \<img alt="GitHub Contribution Snake" src="[https://raw.githubusercontent.com/tusharpatel0701/tusharpatel0701/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/tusharpatel0701/tusharpatel0701/output/github-contribution-grid-snake.svg)" />
-&#x20; \</picture>
-\</p>
+<!-- ═══════════════ PROBLEM SOLVING ═══════════════ -->
+## 💡 Problem Solving
 
----
+<div align="center">
 
-## 🧠 Problem Solving
+<a href="https://leetcode.com/u/TusharPatel0701"><img src="https://img.shields.io/badge/LeetCode-300%2B%20Solved%20%7C%201665%20Rating-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+<a href="https://codechef.com/users/tusharpat0701"><img src="https://img.shields.io/badge/CodeChef-2%E2%98%85%20%7C%201432-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
 
-\<p align="center">
-&#x20; \<a href="[https://leetcode.com/u/TusharPatel0701](https://leetcode.com/u/TusharPatel0701)">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-300%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-300%2B%20Problems%20Solved-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://codechef.com/users/tusharpatel0701](https://codechef.com/users/tusharpatel0701)">
-&#x20;   \<img src="[https://img.shields.io/badge/CodeChef-2%20Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-2%20Star-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+</div>
 
-\<p align="center">
-&#x20; \<i>Consistently improving problem-solving skills through Data Structures and Algorithms.\</i>
-\</p>
+<br/>
 
----
-
-## ✍️ Developer Quote
-
-\<p align="center">
-&#x20; \<img src="[https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=tokyonight)" alt="Developer Quote" />
-\</p>
-
----
-
+<!-- ═══════════════ CONNECT ═══════════════ -->
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, collaborating on meaningful projects, and exploring new opportunities.
+<div align="center">
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/tushar-patel-778464275/](https://www.linkedin.com/in/tushar-patel-778464275/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />   \</a>   \<a href="mailto\:tusharpat0701\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/tusharpatel0701](https://github.com/tusharpatel0701)">     \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<a href="https://www.linkedin.com/in/tushar-patel-778464275/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:tusharpat0701@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://github.com/tusharpatel0701"><img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Status-Open%20to%20Internship%20Opportunities-brightgreen?style=for-the-badge](https://img.shields.io/badge/Status-Open%20to%20Internship%20Opportunities-brightgreen?style=for-the-badge)" />
-\</p>
+<h3>✨ Building. Learning. Engineering. ✨</h3>
 
-\<h3 align="center">"Building today. Engineering tomorrow."\</h3>
+⭐ <i>If you find my projects interesting, consider giving them a star!</i>
 
-\<p align="center">
-&#x20; ⭐ If you find my projects interesting, consider giving them a star!
-\</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7AA2F7,100:00C7B7&height=120&section=footer" width="100%" alt="footer" />
+
+</div>
