@@ -10,6 +10,7 @@
 <a href="https://devpilot-bice.vercel.app/"><img src="https://img.shields.io/badge/🚀_Try_DevPilot-Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="DevPilot Live Demo" /></a>
 <a href="https://www.linkedin.com/in/tushar-patel-778464275/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:tusharpat0701@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://tushar-portfolio-neon-theta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 
 <br/>
 
