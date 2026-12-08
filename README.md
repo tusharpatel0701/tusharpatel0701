@@ -1,9 +1,26 @@
 <!-- ═══════════════ HERO ═══════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C7B7,50:7AA2F7,100:bb9af7&height=240&section=header&text=Hi%2C%20I'm%20Tushar%20Patel%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20Full-Stack%20%C2%B7%20AI%20Enthusiast&descSize=19&descAlignY=60&animation=fadeIn" width="100%" alt="Tushar Patel banner" />
+<!-- Animated banner -->
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00C7B7,50:7AA2F7,100:bb9af7&height=260&section=header&text=Tushar%20Patel&fontSize=64&fontColor=ffffff&fontAlignY=40&stroke=ffffff&strokeWidth=1&desc=Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20Full-Stack%20%C2%B7%20AI%20Enthusiast&descSize=20&descAlignY=65&animation=twinkling" width="100%" alt="Tushar Patel banner" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00C7B7&center=true&vCenter=true&width=780&height=50&lines=Building+Full-Stack+Applications;Java+%7C+Spring+Boot+%7C+Spring+AI;React+%7C+Next.js+%7C+Python;Exploring+Generative+AI+%26+RAG;SIH+2025+Grand+Finalist+%F0%9F%8F%85+%7C+AI+Hackathon+Winner+%F0%9F%A5%87" alt="Typing SVG" />
+<!-- Typing animation -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00C7B7&center=true&vCenter=true&random=false&width=820&height=55&lines=👋+Hi%2C+I'm+Tushar+Patel;🚀+Building+Full-Stack+Applications;☕+Java+%7C+Spring+Boot+%7C+Spring+AI;⚛️+React+%7C+Machine Learning+%7C+Python;🤖+Exploring+Generative+AI+%26+RAG;🏅+SIH+2025+Grand+Finalist;🥇+AI+Hackathon+Winner" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<!-- Quick badges -->
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/MachineLearning-8B5CF6?style=for-the-badge&logo=openai&logoColor=white" />
+
+<br/><br/>
+
+</div>
 
 <br/>
 
@@ -71,13 +88,6 @@ I'm a Computer Science student who enjoys backend engineering and building pract
 
 <!-- ═══════════════ PROJECTS ═══════════════ -->
 ## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/tusharpatel0701/devpilot"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=tusharpatel0701&repo=devpilot&theme=tokyonight&hide_border=true" alt="DevPilot repo card" /></a>
-<a href="https://github.com/tusharpatel0701/GetPlaced-Placement-Portal"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=tusharpatel0701&repo=GetPlaced-Placement-Portal&theme=tokyonight&hide_border=true" alt="GetPlaced repo card" /></a>
-
-</div>
 
 ### 🤖 [DevPilot — AI-Powered Codebase Assistant](https://github.com/tusharpatel0701/devpilot)
 
